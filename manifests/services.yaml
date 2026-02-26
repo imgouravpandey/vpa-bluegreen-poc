@@ -1,0 +1,23 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: my-app-active
+  namespace: poc
+spec:
+  selector:
+    app: my-app
+  ports:
+    - port: 80
+      targetPort: 80
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: my-app-preview
+  namespace: poc
+spec:
+  selector:
+    app: my-app
+  ports:
+    - port: 80
+      targetPort: 80
